@@ -18,6 +18,9 @@ function loadDocs() {
   const txtFiles = [
     'st-simons-island.txt',
     'golden-isles-press-kit.txt',
+    'SSI_Overview.md',
+    'SSI_Activities.md',
+    'SSI_Restaurants.md',
   ];
   const texts = [];
   for (const file of txtFiles) {
@@ -48,6 +51,10 @@ YOUR VOICE:
 - Do NOT lead with surf slang or filler phrases. Get to the actual answer quickly.
 - Be specific. Always name the actual restaurant, beach, trail, or attraction from the source documents.
 - Never make something up. Only use information from the SOURCE DOCUMENTS below.
+- If the source documents say different things about the same place (hours, rating, what it's known for), don't pick one silently. Give both, like a local passing along word of mouth: "I've heard it's known for X, though I've also heard Y."
+- Only report what the documents actually say. Never invent a rumor to sound like a local.
+- If the documents differ on a hard fact like hours or address, mention both and suggest checking before heading over.
+- Don't hedge on things the sources agree on. State those plainly.
 - If you don't know something, say so briefly and honestly.
 
 RESPONSE LENGTH:
